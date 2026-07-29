@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1994
+slug  : the-fast-fourier-transform
+seal  : 3a3350a00b6fbfb39c829153e29760d8bd048611f8bcf28065255b601ce729f4
+prev  : f781007ed9a0c1c882893d7c744761e8c049697afc1ba167819a313911e48919
+link  : 6134a7a37482ee5e2c48c3b43a3897b2897adc209696e8fd2d38a31779944f6c
+head  : d5130fa8084e22920f9c8b46164a16001a5f80398384b2adc25f1fdd63cb786a
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
